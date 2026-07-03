@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 280" fill="none">
+  <defs>
+    <linearGradient id="tulipGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4EC"/>
+      <stop offset="50%" stop-color="#F48FB1"/>
+      <stop offset="100%" stop-color="#E91E8C"/>
+    </linearGradient>
+    <linearGradient id="tulipInner" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB7D5" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#F06292" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <!-- Stem -->
+  <path d="M80 270 Q78 230 80 180" stroke="#66BB6A" stroke-width="4" stroke-linecap="round"/>
+  <!-- Leaf -->
+  <path d="M80 230 Q55 210 45 220 Q65 228 80 230Z" fill="#81C784"/>
+  <path d="M80 200 Q105 180 115 190 Q95 198 80 200Z" fill="#66BB6A"/>
+  <!-- Tulip body -->
+  <path d="M80 180 C55 160 45 130 50 105 C55 85 70 70 80 68 C90 70 105 85 110 105 C115 130 105 160 80 180Z" fill="url(#tulipGrad)"/>
+  <!-- Inner petal shading -->
+  <path d="M80 175 C65 155 60 130 63 108 C67 90 75 78 80 76 L80 175Z" fill="url(#tulipInner)"/>
+  <!-- Petal edges -->
+  <path d="M50 105 C45 90 55 68 65 60 C72 55 78 58 80 68" stroke="#F06292" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <path d="M110 105 C115 90 105 68 95 60 C88 55 82 58 80 68" stroke="#AD1457" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <!-- Highlight -->
+  <ellipse cx="67" cy="120" rx="8" ry="20" fill="white" opacity="0.2" transform="rotate(-10 67 120)"/>
+</svg>

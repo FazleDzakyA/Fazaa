@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" fill="none">
+  <defs>
+    <radialGradient id="lp3a" cx="35%" cy="80%" r="70%">
+      <stop offset="0%" stop-color="#FFCCE8"/>
+      <stop offset="100%" stop-color="#EC407A"/>
+    </radialGradient>
+    <radialGradient id="lp3b" cx="65%" cy="20%" r="65%">
+      <stop offset="0%" stop-color="#FCE4EC"/>
+      <stop offset="100%" stop-color="#F06292"/>
+    </radialGradient>
+    <radialGradient id="lc3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDE7"/>
+      <stop offset="100%" stop-color="#FFC107"/>
+    </radialGradient>
+    <filter id="glow3">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Leaning stem -->
+  <path d="M80 310 Q85 270 95 240 Q105 210 130 175" stroke="#66BB6A" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M95 260 Q70 240 58 248 Q78 253 95 260Z" fill="#81C784"/>
+  <path d="M105 235 Q130 215 145 223 Q125 228 105 235Z" fill="#66BB6A"/>
+  <path d="M118 210 Q94 192 82 200 Q102 205 118 210Z" fill="#A5D6A7"/>
+
+  <!-- Glow halo -->
+  <circle cx="140" cy="140" r="65" fill="rgba(255,183,213,0.14)"/>
+
+  <!-- Back petals -->
+  <ellipse cx="140" cy="96"  rx="24" ry="54" fill="url(#lp3a)" opacity="0.6" transform="rotate(-42 140 140)"/>
+  <ellipse cx="140" cy="96"  rx="24" ry="54" fill="url(#lp3b)" opacity="0.6" transform="rotate(42 140 140)"/>
+  <ellipse cx="140" cy="186" rx="24" ry="54" fill="url(#lp3a)" opacity="0.6" transform="rotate(0 140 140)"/>
+
+  <!-- Front petals -->
+  <ellipse cx="140" cy="98"  rx="21" ry="52" fill="url(#lp3a)" transform="rotate(-16 140 140)"/>
+  <ellipse cx="140" cy="98"  rx="21" ry="52" fill="url(#lp3b)" transform="rotate(16 140 140)"/>
+  <ellipse cx="140" cy="183" rx="21" ry="50" fill="url(#lp3b)" opacity="0.88" transform="rotate(182 140 140)"/>
+
+  <!-- Spots on petals (lily characteristic) -->
+  <circle cx="128" cy="115" r="2.5" fill="#AD1457" opacity="0.5"/>
+  <circle cx="135" cy="108" r="2"   fill="#AD1457" opacity="0.4"/>
+  <circle cx="152" cy="115" r="2.5" fill="#AD1457" opacity="0.5"/>
+  <circle cx="145" cy="108" r="2"   fill="#AD1457" opacity="0.4"/>
+  <circle cx="140" cy="120" r="2"   fill="#AD1457" opacity="0.35"/>
+
+  <!-- Veins -->
+  <path d="M140 168 Q126 138 120 98" stroke="#E91E63" stroke-width="0.9" opacity="0.3" fill="none"/>
+  <path d="M140 168 Q154 138 160 98" stroke="#E91E63" stroke-width="0.9" opacity="0.3" fill="none"/>
+
+  <!-- Petal shine -->
+  <ellipse cx="130" cy="118" rx="6" ry="22" fill="white" opacity="0.15" transform="rotate(-16 130 118)"/>
+
+  <!-- Center -->
+  <circle cx="140" cy="140" r="15" fill="url(#lc3)" filter="url(#glow3)"/>
+  <circle cx="140" cy="140" r="7"  fill="#FFCA28"/>
+
+  <!-- Stamens -->
+  <line x1="140" y1="140" x2="140" y2="116" stroke="#C8E6C9" stroke-width="1.6"/>
+  <circle cx="140" cy="114" r="4" fill="#FFEE58"/>
+  <line x1="140" y1="140" x2="156" y2="128" stroke="#C8E6C9" stroke-width="1.6"/>
+  <circle cx="158" cy="126" r="4" fill="#FFD600"/>
+  <line x1="140" y1="140" x2="158" y2="153" stroke="#C8E6C9" stroke-width="1.6"/>
+  <circle cx="160" cy="155" r="4" fill="#FFEE58"/>
+  <line x1="140" y1="140" x2="140" y2="165" stroke="#C8E6C9" stroke-width="1.6"/>
+  <circle cx="140" cy="167" r="4" fill="#FFD600"/>
+  <line x1="140" y1="140" x2="122" y2="153" stroke="#C8E6C9" stroke-width="1.6"/>
+  <circle cx="120" cy="155" r="4" fill="#FFEE58"/>
+  <line x1="140" y1="140" x2="124" y2="128" stroke="#C8E6C9" stroke-width="1.6"/>
+  <circle cx="122" cy="126" r="4" fill="#FFD600"/>
+</svg>

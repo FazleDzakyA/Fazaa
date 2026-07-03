@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <defs>
+    <radialGradient id="sakGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FCE4EC"/>
+      <stop offset="60%" stop-color="#F8BBD9"/>
+      <stop offset="100%" stop-color="#F48FB1"/>
+    </radialGradient>
+    <radialGradient id="sakCenter" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="100%" stop-color="#FFCA28"/>
+    </radialGradient>
+  </defs>
+  <!-- 5 petals of Sakura -->
+  <ellipse cx="100" cy="68" rx="18" ry="32" fill="url(#sakGrad)" transform="rotate(0 100 100)"/>
+  <ellipse cx="100" cy="68" rx="18" ry="32" fill="url(#sakGrad)" transform="rotate(72 100 100)"/>
+  <ellipse cx="100" cy="68" rx="18" ry="32" fill="url(#sakGrad)" transform="rotate(144 100 100)"/>
+  <ellipse cx="100" cy="68" rx="18" ry="32" fill="url(#sakGrad)" transform="rotate(216 100 100)"/>
+  <ellipse cx="100" cy="68" rx="18" ry="32" fill="url(#sakGrad)" transform="rotate(288 100 100)"/>
+  <!-- Petal notch lines -->
+  <path d="M100 100 L100 68" stroke="#F06292" stroke-width="0.8" opacity="0.4" transform="rotate(0 100 100)"/>
+  <path d="M100 100 L100 68" stroke="#F06292" stroke-width="0.8" opacity="0.4" transform="rotate(72 100 100)"/>
+  <path d="M100 100 L100 68" stroke="#F06292" stroke-width="0.8" opacity="0.4" transform="rotate(144 100 100)"/>
+  <path d="M100 100 L100 68" stroke="#F06292" stroke-width="0.8" opacity="0.4" transform="rotate(216 100 100)"/>
+  <path d="M100 100 L100 68" stroke="#F06292" stroke-width="0.8" opacity="0.4" transform="rotate(288 100 100)"/>
+  <!-- Petal highlight -->
+  <ellipse cx="100" cy="72" rx="8" ry="15" fill="white" opacity="0.25" transform="rotate(0 100 100)"/>
+  <ellipse cx="100" cy="72" rx="8" ry="15" fill="white" opacity="0.25" transform="rotate(72 100 100)"/>
+  <ellipse cx="100" cy="72" rx="8" ry="15" fill="white" opacity="0.25" transform="rotate(144 100 100)"/>
+  <ellipse cx="100" cy="72" rx="8" ry="15" fill="white" opacity="0.25" transform="rotate(216 100 100)"/>
+  <ellipse cx="100" cy="72" rx="8" ry="15" fill="white" opacity="0.25" transform="rotate(288 100 100)"/>
+  <!-- Center -->
+  <circle cx="100" cy="100" r="14" fill="url(#sakCenter)"/>
+  <circle cx="100" cy="100" r="8" fill="#FFCA28"/>
+  <!-- Stamens -->
+  <line x1="100" y1="100" x2="100" y2="82" stroke="#A5D6A7" stroke-width="1.2"/>
+  <circle cx="100" cy="80" r="2.5" fill="#66BB6A"/>
+  <line x1="100" y1="100" x2="114" y2="88" stroke="#A5D6A7" stroke-width="1.2"/>
+  <circle cx="116" cy="87" r="2.5" fill="#66BB6A"/>
+  <line x1="100" y1="100" x2="114" y2="112" stroke="#A5D6A7" stroke-width="1.2"/>
+  <circle cx="116" cy="113" r="2.5" fill="#A5D6A7"/>
+  <line x1="100" y1="100" x2="86" y2="112" stroke="#A5D6A7" stroke-width="1.2"/>
+  <circle cx="84" cy="113" r="2.5" fill="#66BB6A"/>
+  <line x1="100" y1="100" x2="86" y2="88" stroke="#A5D6A7" stroke-width="1.2"/>
+  <circle cx="84" cy="87" r="2.5" fill="#A5D6A7"/>
+</svg>

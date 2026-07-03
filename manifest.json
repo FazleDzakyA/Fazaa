@@ -1,0 +1,20 @@
+{
+  "name": "F-Azaa",
+  "short_name": "F-Azaa",
+  "description": "Pink Lily Garden — Personal Aesthetic Digital Experience",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8FC",
+  "theme_color": "#F8BBD9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "entertainment"],
+  "lang": "id"
+}

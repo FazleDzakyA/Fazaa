@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 200" fill="none">
+  <defs>
+    <radialGradient id="bbGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FCE4EC"/>
+    </radialGradient>
+  </defs>
+  <!-- Stems network -->
+  <path d="M90 195 Q88 170 85 155" stroke="#A5D6A7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M85 155 Q70 140 60 130" stroke="#A5D6A7" stroke-width="1.5"/>
+  <path d="M85 155 Q85 138 82 125" stroke="#A5D6A7" stroke-width="1.5"/>
+  <path d="M85 155 Q100 138 110 125" stroke="#A5D6A7" stroke-width="1.5"/>
+  <path d="M60 130 Q48 118 40 108" stroke="#A5D6A7" stroke-width="1.2"/>
+  <path d="M60 130 Q62 115 60 102" stroke="#A5D6A7" stroke-width="1.2"/>
+  <path d="M110 125 Q122 112 130 100" stroke="#A5D6A7" stroke-width="1.2"/>
+  <path d="M110 125 Q108 110 112 98" stroke="#A5D6A7" stroke-width="1.2"/>
+  <path d="M82 125 Q75 110 72 98" stroke="#A5D6A7" stroke-width="1.2"/>
+  <path d="M82 125 Q90 110 93 97" stroke="#A5D6A7" stroke-width="1.2"/>
+  <!-- Tiny flowers -->
+  <g>
+    <circle cx="40" cy="106" r="7" fill="url(#bbGrad)" opacity="0.95"/>
+    <circle cx="40" cy="106" r="3" fill="#FFB7D5"/>
+  </g>
+  <g>
+    <circle cx="60" cy="100" r="6" fill="url(#bbGrad)" opacity="0.9"/>
+    <circle cx="60" cy="100" r="2.5" fill="#FFB7D5"/>
+  </g>
+  <g>
+    <circle cx="72" cy="95" r="7" fill="url(#bbGrad)"/>
+    <circle cx="72" cy="95" r="3" fill="#F8BBD9"/>
+  </g>
+  <g>
+    <circle cx="93" cy="94" r="6" fill="url(#bbGrad)"/>
+    <circle cx="93" cy="94" r="2.5" fill="#FFB7D5"/>
+  </g>
+  <g>
+    <circle cx="112" cy="96" r="7" fill="url(#bbGrad)" opacity="0.95"/>
+    <circle cx="112" cy="96" r="3" fill="#F8BBD9"/>
+  </g>
+  <g>
+    <circle cx="130" cy="98" r="6" fill="url(#bbGrad)" opacity="0.9"/>
+    <circle cx="130" cy="98" r="2.5" fill="#FFB7D5"/>
+  </g>
+  <!-- Extra small flowers -->
+  <circle cx="52" cy="118" r="4" fill="white" opacity="0.8"/>
+  <circle cx="52" cy="118" r="1.8" fill="#FCE4EC"/>
+  <circle cx="102" cy="115" r="5" fill="white" opacity="0.85"/>
+  <circle cx="102" cy="115" r="2" fill="#FFD6E8"/>
+  <circle cx="120" cy="112" r="4" fill="white" opacity="0.8"/>
+  <circle cx="120" cy="112" r="1.8" fill="#FCE4EC"/>
+  <circle cx="78" cy="112" r="4" fill="white" opacity="0.85"/>
+  <circle cx="78" cy="112" r="1.8" fill="#FFD6E8"/>
+  <!-- Leaf -->
+  <path d="M90 170 Q75 155 70 160 Q80 162 90 170Z" fill="#A5D6A7"/>
+  <path d="M90 175 Q105 160 110 165 Q100 167 90 175Z" fill="#81C784"/>
+</svg>

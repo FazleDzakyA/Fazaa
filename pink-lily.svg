@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300" fill="none">
+  <defs>
+    <radialGradient id="petalGrad1" cx="50%" cy="80%" r="60%">
+      <stop offset="0%" stop-color="#FFB7D5"/>
+      <stop offset="100%" stop-color="#F48FB1"/>
+    </radialGradient>
+    <radialGradient id="petalGrad2" cx="50%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#FCE4EC"/>
+      <stop offset="100%" stop-color="#F06292"/>
+    </radialGradient>
+    <radialGradient id="centerGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF9C4"/>
+      <stop offset="100%" stop-color="#FFD54F"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Stem -->
+  <path d="M100 280 Q98 220 100 160" stroke="#66BB6A" stroke-width="4" stroke-linecap="round"/>
+  <!-- Leaves -->
+  <path d="M100 230 Q75 210 60 220 Q80 225 100 230Z" fill="#81C784"/>
+  <path d="M100 210 Q125 190 140 200 Q120 205 100 210Z" fill="#66BB6A"/>
+  <path d="M100 190 Q72 170 58 178 Q78 183 100 190Z" fill="#81C784"/>
+  <!-- Back petals -->
+  <ellipse cx="100" cy="120" rx="22" ry="55" fill="url(#petalGrad1)" opacity="0.7" transform="rotate(-40 100 120)"/>
+  <ellipse cx="100" cy="120" rx="22" ry="55" fill="url(#petalGrad1)" opacity="0.7" transform="rotate(40 100 120)"/>
+  <ellipse cx="100" cy="120" rx="22" ry="55" fill="url(#petalGrad2)" opacity="0.7" transform="rotate(180 100 120)"/>
+  <!-- Front petals -->
+  <ellipse cx="100" cy="130" rx="20" ry="50" fill="url(#petalGrad1)" transform="rotate(-15 100 130)"/>
+  <ellipse cx="100" cy="130" rx="20" ry="50" fill="url(#petalGrad1)" transform="rotate(15 100 130)"/>
+  <ellipse cx="100" cy="125" rx="20" ry="50" fill="url(#petalGrad2)" transform="rotate(200 100 125)"/>
+  <!-- Petal veins -->
+  <line x1="100" y1="160" x2="88" y2="95" stroke="#F06292" stroke-width="0.8" opacity="0.5"/>
+  <line x1="100" y1="160" x2="112" y2="95" stroke="#F06292" stroke-width="0.8" opacity="0.5"/>
+  <!-- Center -->
+  <circle cx="100" cy="130" r="12" fill="url(#centerGrad)" filter="url(#glow)"/>
+  <circle cx="100" cy="130" r="6" fill="#FFCA28"/>
+  <!-- Stamens -->
+  <line x1="100" y1="130" x2="92" y2="108" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="92" cy="106" r="3" fill="#FFEE58"/>
+  <line x1="100" y1="130" x2="108" y2="108" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="108" cy="106" r="3" fill="#FFEE58"/>
+  <line x1="100" y1="130" x2="100" y2="105" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="100" cy="103" r="3" fill="#FFEE58"/>
+  <line x1="100" y1="130" x2="85" y2="115" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="83" cy="113" r="3" fill="#F9A825"/>
+  <line x1="100" y1="130" x2="115" y2="115" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="117" cy="113" r="3" fill="#F9A825"/>
+</svg>

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F8BBD9" />
+
+  <!-- SEO -->
+  <title>F-Azaa — Pink Lily Garden | Personal Aesthetic Digital Experience</title>
+  <meta name="description" content="F-Azaa — A premium personal aesthetic digital experience. Every smile has a story. Pink Lily Garden concept with glassmorphism and elegant animations." />
+  <meta name="keywords" content="F-Azaa, Pink Lily, personal website, aesthetic, glassmorphism, premium" />
+  <meta name="author" content="F-Azaa" />
+  <link rel="canonical" href="/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="F-Azaa — Pink Lily Garden" />
+  <meta property="og:description" content="Every Smile Has A Story. A premium personal aesthetic digital experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/icons/og-image.png" />
+  <meta property="og:url" content="/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="F-Azaa — Pink Lily Garden" />
+  <meta name="twitter:description" content="Every Smile Has A Story." />
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loading-screen" aria-label="Loading F-Azaa">
+    <div class="loader-glow-ring"></div>
+    <div class="loader-content">
+      <div class="loader-logo" id="loader-logo">F-Azaa</div>
+      <p class="loader-sub">Pink Lily Garden</p>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <span class="loader-percent" id="loader-percent">0%</span>
+    </div>
+    <div class="loader-petals" id="loader-petals"></div>
+  </div>
+
+  <!-- ========== MOUSE GLOW ========== -->
+  <div id="mouse-glow" aria-hidden="true"></div>
+
+  <!-- ========== AURORA BACKGROUND ========== -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+    <div class="aurora-blob blob-3"></div>
+  </div>
+
+  <!-- ========== BACKGROUND PETALS CONTAINER ========== -->
+  <div id="bg-petals" aria-hidden="true"></div>
+
+  <!-- ========== BACKGROUND FLOWER DECORATIONS ========== -->
+  <div class="bg-flowers" aria-hidden="true">
+    <!-- Top Left: Lily Bouquet (3 blooms) -->
+    <div class="bg-flower bg-lily tl">
+      <img src="assets/svg/pink-lily-bouquet.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Top Right: Lily variant 2 -->
+    <div class="bg-flower bg-lily tr">
+      <img src="assets/svg/pink-lily-2.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Upper Mid Left: Lily head accent -->
+    <div class="bg-flower bg-lily-head uml">
+      <img src="assets/svg/pink-lily-head.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Upper Mid Right: Tulip -->
+    <div class="bg-flower bg-tulip umr">
+      <img src="assets/svg/pink-tulip.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Mid Left: Lily variant 3 (leaning) -->
+    <div class="bg-flower bg-lily ml">
+      <img src="assets/svg/pink-lily-3.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Mid Right: Sakura -->
+    <div class="bg-flower bg-sakura mr">
+      <img src="assets/svg/sakura.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Lower Mid Left: Baby's Breath -->
+    <div class="bg-flower bg-babys-breath lml">
+      <img src="assets/svg/babys-breath.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Lower Mid Right: Lily variant 4 (triple bloom) -->
+    <div class="bg-flower bg-lily lmr">
+      <img src="assets/svg/pink-lily-4.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Bottom Left: Lily original -->
+    <div class="bg-flower bg-lily bl">
+      <img src="assets/svg/pink-lily.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Bottom Right: Lily 2 -->
+    <div class="bg-flower bg-lily br">
+      <img src="assets/svg/pink-lily-2.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Center accent: Lily head -->
+    <div class="bg-flower bg-lily center-deco">
+      <img src="assets/svg/pink-lily-head.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Far left edge: Lily 3 vertical -->
+    <div class="bg-flower bg-lily far-left">
+      <img src="assets/svg/pink-lily-3.svg" alt="" loading="lazy" />
+    </div>
+    <!-- Far right edge: Bouquet -->
+    <div class="bg-flower bg-lily far-right">
+      <img src="assets/svg/pink-lily-bouquet.svg" alt="" loading="lazy" />
+    </div>
+  </div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar" role="navigation" aria-label="Main Navigation">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="nav-logo" aria-label="F-Azaa Home">
+        <span class="nav-logo-text">F-Azaa</span>
+        <span class="nav-logo-dot"></span>
+      </a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+        <li><a href="#flower" class="nav-link" data-section="flower">Flower</a></li>
+        <li><a href="#music" class="nav-link" data-section="music">Music</a></li>
+        <li><a href="#message" class="nav-link" data-section="message">Message</a></li>
+        <li><a href="#footer" class="nav-link" data-section="footer">Footer</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero-section" aria-label="Hero">
+    <!-- Floating sparkles -->
+    <div class="hero-sparkles" id="hero-sparkles" aria-hidden="true"></div>
+
+    <!-- Floating light orbs -->
+    <div class="hero-orb orb-1" aria-hidden="true"></div>
+    <div class="hero-orb orb-2" aria-hidden="true"></div>
+    <div class="hero-orb orb-3" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">Pink Lily Garden ✿</div>
+      <h1 class="hero-title reveal-up" id="hero-title">F-Azaa</h1>
+      <p class="hero-subtitle reveal-up">Every Smile Has A Story.</p>
+      <div class="hero-actions reveal-up">
+        <button class="btn-explore" id="btn-explore" aria-label="Explore F-Azaa">
+          <span class="btn-text">Explore</span>
+          <span class="btn-icon">✦</span>
+          <span class="btn-ripple"></span>
+        </button>
+      </div>
+
+      <!-- Glass Bucket Illustration -->
+      <div class="hero-bucket reveal-up" aria-label="Glass flower bucket">
+        <div class="bucket-glass">
+          <div class="bucket-water-line"></div>
+          <div class="bucket-reflection"></div>
+          <!-- Mini flowers in hero bucket -->
+          <div class="bucket-mini-flowers">
+            <img src="assets/svg/babys-breath.svg" class="mini-flower" alt="" loading="lazy" />
+            <img src="assets/svg/sakura.svg" class="mini-flower" alt="" loading="lazy" />
+            <img src="assets/svg/pink-lily.svg" class="mini-flower main" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="bucket-shadow"></div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ========== SPECIAL FLOWER SECTION ========== -->
+  <section id="flower" class="flower-section" aria-label="Flower Growth">
+    <div class="section-header reveal-up">
+      <span class="section-tag">✿ Special</span>
+      <h2 class="section-title">A Flower That Grows With You</h2>
+      <p class="section-sub">Watch as a Pink Lily blooms just for you</p>
+    </div>
+
+    <div class="flower-stage-wrap">
+      <!-- Stage labels -->
+      <div class="flower-stage-label" id="flower-stage-label">Waiting to bloom...</div>
+
+      <!-- Main SVG Growth Canvas -->
+      <div class="flower-canvas" id="flower-canvas" aria-label="Animated flower growth">
+        <!-- Bucket -->
+        <svg class="flower-svg" id="flower-svg" viewBox="0 0 320 480" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="glassGrad" cx="30%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.6)"/>
+              <stop offset="100%" stop-color="rgba(248,187,217,0.25)"/>
+            </radialGradient>
+            <radialGradient id="soilGrad" cx="50%" cy="0%" r="100%">
+              <stop offset="0%" stop-color="#8D6E63"/>
+              <stop offset="100%" stop-color="#5D4037"/>
+            </soilGrad>
+            <linearGradient id="stemGrowGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+              <stop offset="0%" stop-color="#66BB6A"/>
+              <stop offset="100%" stop-color="#A5D6A7"/>
+            </linearGradient>
+            <radialGradient id="lilyPetal" cx="40%" cy="70%" r="60%">
+              <stop offset="0%" stop-color="#FFB7D5"/>
+              <stop offset="100%" stop-color="#F48FB1"/>
+            </radialGradient>
+            <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(255,183,213,0.6)"/>
+              <stop offset="100%" stop-color="rgba(255,183,213,0)"/>
+            </radialGradient>
+            <filter id="bloomGlow">
+              <feGaussianBlur stdDeviation="4" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+            <filter id="softGlow">
+              <feGaussianBlur stdDeviation="2" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <!-- Stage 1: Glass Bucket (always visible) -->
+          <g id="stage-bucket">
+            <!-- Bucket body -->
+            <path d="M90 420 L100 310 L220 310 L230 420 Z" fill="url(#glassGrad)" stroke="rgba(255,255,255,0.6)" stroke-width="2"/>
+            <!-- Bucket rim -->
+            <rect x="95" y="300" width="130" height="16" rx="8" fill="rgba(255,255,255,0.4)" stroke="rgba(255,255,255,0.7)" stroke-width="1.5"/>
+            <!-- Bucket glass shine -->
+            <path d="M108 320 Q112 360 110 410" stroke="rgba(255,255,255,0.5)" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <path d="M118 315 Q122 355 120 400" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            <!-- Bucket bottom -->
+            <ellipse cx="160" cy="420" rx="70" ry="8" fill="rgba(248,187,217,0.3)"/>
+            <!-- Handle -->
+            <path d="M100 310 Q90 275 110 265 Q130 255 160 258 Q190 255 210 265 Q230 275 220 310" stroke="rgba(255,255,255,0.5)" stroke-width="2" fill="none"/>
+            <!-- Water shimmer -->
+            <ellipse cx="160" cy="318" rx="58" ry="6" fill="rgba(255,214,232,0.3)"/>
+          </g>
+
+          <!-- Stage 2: Soil (hidden initially) -->
+          <g id="stage-soil" opacity="0">
+            <ellipse cx="160" cy="395" rx="60" ry="20" fill="#795548"/>
+            <ellipse cx="160" cy="393" rx="58" ry="12" fill="#8D6E63"/>
+            <!-- Soil texture dots -->
+            <circle cx="140" cy="392" r="2" fill="#5D4037" opacity="0.6"/>
+            <circle cx="155" cy="389" r="1.5" fill="#5D4037" opacity="0.6"/>
+            <circle cx="172" cy="392" r="2" fill="#5D4037" opacity="0.6"/>
+            <circle cx="185" cy="390" r="1.5" fill="#6D4C41" opacity="0.6"/>
+            <circle cx="148" cy="396" r="1.5" fill="#6D4C41" opacity="0.6"/>
+          </g>
+
+          <!-- Stage 3: Sprout (hidden initially) -->
+          <g id="stage-sprout" opacity="0">
+            <path d="M160 393 Q159 375 160 360" stroke="#66BB6A" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <!-- Two tiny leaves -->
+            <path d="M160 368 Q148 360 144 365 Q152 368 160 368Z" fill="#81C784"/>
+            <path d="M160 368 Q172 360 176 365 Q168 368 160 368Z" fill="#66BB6A"/>
+          </g>
+
+          <!-- Stage 4: Leaves (hidden initially) -->
+          <g id="stage-leaves" opacity="0">
+            <path d="M160 393 Q158 355 160 320" stroke="url(#stemGrowGrad)" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <path d="M160 360 Q135 342 124 350 Q142 355 160 360Z" fill="#81C784"/>
+            <path d="M160 345 Q185 327 196 335 Q178 340 160 345Z" fill="#66BB6A"/>
+          </g>
+
+          <!-- Stage 5: Tall Stem (hidden initially) -->
+          <g id="stage-tall" opacity="0">
+            <path d="M160 393 Q157 340 160 280" stroke="url(#stemGrowGrad)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+            <!-- Extra leaves -->
+            <path d="M160 360 Q128 340 116 350 Q138 356 160 360Z" fill="#81C784"/>
+            <path d="M160 338 Q192 318 204 328 Q182 334 160 338Z" fill="#66BB6A"/>
+            <path d="M160 315 Q132 298 120 306 Q142 312 160 315Z" fill="#A5D6A7"/>
+          </g>
+
+          <!-- Stage 6: Bud (hidden initially) -->
+          <g id="stage-bud" opacity="0">
+            <path d="M160 393 Q156 340 160 280" stroke="url(#stemGrowGrad)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+            <!-- Leaves carried over -->
+            <path d="M160 360 Q128 340 116 350 Q142 356 160 360Z" fill="#81C784"/>
+            <path d="M160 330 Q192 310 204 320 Q182 326 160 330Z" fill="#66BB6A"/>
+            <!-- Bud -->
+            <ellipse cx="160" cy="248" rx="16" ry="30" fill="#F8BBD9"/>
+            <path d="M148 255 Q160 230 172 255" fill="#F48FB1"/>
+            <ellipse cx="160" cy="246" rx="14" ry="26" fill="rgba(252,228,236,0.8)"/>
+            <path d="M152 260 Q160 235 168 260" fill="rgba(255,214,232,0.5)"/>
+          </g>
+
+          <!-- Stage 7: Full Bloom (hidden initially) -->
+          <g id="stage-bloom" opacity="0" filter="url(#bloomGlow)">
+            <!-- Main Lily bloomed -->
+            <!-- Stem -->
+            <path d="M160 393 Q156 340 160 275" stroke="url(#stemGrowGrad)" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <!-- Leaves -->
+            <path d="M160 362 Q124 340 110 352 Q138 358 160 362Z" fill="#81C784"/>
+            <path d="M160 340 Q196 318 210 330 Q184 336 160 340Z" fill="#66BB6A"/>
+            <path d="M160 318 Q128 300 115 310 Q140 316 160 318Z" fill="#A5D6A7"/>
+
+            <!-- Bloom glow circle -->
+            <circle cx="160" cy="210" r="55" fill="url(#glowGrad)"/>
+
+            <!-- Petals - back row -->
+            <ellipse cx="160" cy="175" rx="18" ry="42" fill="#FFB7D5" opacity="0.75" transform="rotate(-35 160 210)"/>
+            <ellipse cx="160" cy="175" rx="18" ry="42" fill="#F8BBD9" opacity="0.75" transform="rotate(35 160 210)"/>
+            <ellipse cx="160" cy="175" rx="18" ry="42" fill="#FCE4EC" opacity="0.75" transform="rotate(180 160 210)"/>
+
+            <!-- Petals - front row -->
+            <ellipse cx="160" cy="175" rx="18" ry="44" fill="url(#lilyPetal)" transform="rotate(-15 160 210)"/>
+            <ellipse cx="160" cy="175" rx="18" ry="44" fill="url(#lilyPetal)" transform="rotate(15 160 210)"/>
+            <ellipse cx="160" cy="175" rx="18" ry="44" fill="#FCE4EC" opacity="0.9" transform="rotate(195 160 210)"/>
+
+            <!-- Petal veins -->
+            <line x1="160" y1="250" x2="145" y2="178" stroke="#F06292" stroke-width="0.8" opacity="0.4"/>
+            <line x1="160" y1="250" x2="175" y2="178" stroke="#F06292" stroke-width="0.8" opacity="0.4"/>
+
+            <!-- Center -->
+            <circle cx="160" cy="210" r="14" fill="#FFF9C4" filter="url(#softGlow)"/>
+            <circle cx="160" cy="210" r="8" fill="#FFCA28"/>
+
+            <!-- Stamens -->
+            <line x1="160" y1="210" x2="160" y2="192" stroke="#A5D6A7" stroke-width="1.5"/>
+            <circle cx="160" cy="190" r="3.5" fill="#FFEE58"/>
+            <line x1="160" y1="210" x2="174" y2="200" stroke="#A5D6A7" stroke-width="1.5"/>
+            <circle cx="176" cy="199" r="3.5" fill="#F9A825"/>
+            <line x1="160" y1="210" x2="174" y2="220" stroke="#A5D6A7" stroke-width="1.5"/>
+            <circle cx="176" cy="221" r="3.5" fill="#FFEE58"/>
+            <line x1="160" y1="210" x2="146" y2="220" stroke="#A5D6A7" stroke-width="1.5"/>
+            <circle cx="144" cy="221" r="3.5" fill="#F9A825"/>
+            <line x1="160" y1="210" x2="146" y2="200" stroke="#A5D6A7" stroke-width="1.5"/>
+            <circle cx="144" cy="199" r="3.5" fill="#FFEE58"/>
+
+            <!-- Side tulip -->
+            <path d="M220 390 Q218 360 220 330" stroke="#66BB6A" stroke-width="3" fill="none"/>
+            <path d="M220 330 C205 310 198 290 202 272 C206 258 214 248 220 246 C226 248 234 258 238 272 C242 290 235 310 220 330Z" fill="#F8BBD9"/>
+
+            <!-- Side Baby's Breath -->
+            <path d="M105 390 Q108 365 112 345" stroke="#A5D6A7" stroke-width="2" fill="none"/>
+            <circle cx="112" cy="342" r="6" fill="white" opacity="0.9"/>
+            <circle cx="112" cy="342" r="3" fill="#FFB7D5"/>
+            <circle cx="98" cy="330" r="5" fill="white" opacity="0.85"/>
+            <circle cx="98" cy="330" r="2.5" fill="#FFD6E8"/>
+            <circle cx="122" cy="328" r="5" fill="white" opacity="0.9"/>
+            <circle cx="122" cy="328" r="2.5" fill="#FFB7D5"/>
+            <path d="M112 345 Q98 332 98 332" stroke="#A5D6A7" stroke-width="1.2" fill="none"/>
+            <path d="M112 345 Q122 330 122 330" stroke="#A5D6A7" stroke-width="1.2" fill="none"/>
+          </g>
+        </svg>
+
+        <!-- Sparkles overlay for bloom -->
+        <div class="bloom-sparkles" id="bloom-sparkles" aria-hidden="true"></div>
+      </div>
+
+      <!-- Stage progress dots -->
+      <div class="stage-dots" id="stage-dots" aria-hidden="true">
+        <span class="stage-dot active" data-stage="1"></span>
+        <span class="stage-dot" data-stage="2"></span>
+        <span class="stage-dot" data-stage="3"></span>
+        <span class="stage-dot" data-stage="4"></span>
+        <span class="stage-dot" data-stage="5"></span>
+        <span class="stage-dot" data-stage="6"></span>
+        <span class="stage-dot" data-stage="7"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section id="gallery" class="gallery-section" aria-label="Photo Gallery">
+    <div class="section-header reveal-up">
+      <span class="section-tag">✿ Gallery</span>
+      <h2 class="section-title">Captured Moments</h2>
+      <p class="section-sub">Add your photos and let them bloom</p>
+    </div>
+
+    <div class="gallery-grid" id="gallery-grid">
+      <!-- Card 1 -->
+      <article class="gallery-card reveal-up" data-index="0" tabindex="0" aria-label="Gallery photo 1">
+        <div class="gallery-card-inner">
+          <div class="gallery-img-wrap">
+            <img
+              src="assets/images/photo1.jpg"
+              data-src="assets/images/photo1.jpg"
+              alt="Memory 1"
+              class="gallery-img"
+              loading="lazy"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Cdefs%3E%3ClinearGradient id=%22g1%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23FCE4EC%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23F8BBD9%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22400%22 height=%22300%22 fill=%22url(%23g1)%22/%3E%3Ccircle cx=%22200%22 cy=%22130%22 r=%2255%22 fill=%22rgba(255,255,255,0.3)%22/%3E%3Ctext x=%22200%22 y=%22138%22 font-family=%22serif%22 font-size=%2248%22 fill=%22rgba(255,255,255,0.8)%22 text-anchor=%22middle%22%3E✿%3C/text%3E%3Ctext x=%22200%22 y=%22200%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22rgba(240,98,146,0.7)%22 text-anchor=%22middle%22%3EAdd your photo%3C/text%3E%3C/svg%3E'"
+            />
+          </div>
+          <div class="gallery-caption">
+            <p class="gallery-caption-text">Memory 1</p>
+            <span class="gallery-icon">✦</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="gallery-card reveal-up" data-index="1" tabindex="0" aria-label="Gallery photo 2">
+        <div class="gallery-card-inner">
+          <div class="gallery-img-wrap">
+            <img
+              src="assets/images/photo2.jpg"
+              data-src="assets/images/photo2.jpg"
+              alt="Memory 2"
+              class="gallery-img"
+              loading="lazy"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3CdefinitionsGradient%3E%3CdefinitionsLinearGradient id=%22g2%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23FFD6E8%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23F48FB1%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22400%22 height=%22300%22 fill=%22url(%23g2)%22/%3E%3Ccircle cx=%22200%22 cy=%22130%22 r=%2255%22 fill=%22rgba(255,255,255,0.3)%22/%3E%3Ctext x=%22200%22 y=%22138%22 font-family=%22serif%22 font-size=%2248%22 fill=%22rgba(255,255,255,0.8)%22 text-anchor=%22middle%22%3E❀%3C/text%3E%3Ctext x=%22200%22 y=%22200%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22rgba(240,98,146,0.7)%22 text-anchor=%22middle%22%3EAdd your photo%3C/text%3E%3C/svg%3E'"
+            />
+          </div>
+          <div class="gallery-caption">
+            <p class="gallery-caption-text">Memory 2</p>
+            <span class="gallery-icon">✦</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="gallery-card reveal-up" data-index="2" tabindex="0" aria-label="Gallery photo 3">
+        <div class="gallery-card-inner">
+          <div class="gallery-img-wrap">
+            <img
+              src="assets/images/photo3.jpg"
+              data-src="assets/images/photo3.jpg"
+              alt="Memory 3"
+              class="gallery-img"
+              loading="lazy"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3CdefinitionsGradient%3E%3CdefinitionsLinearGradient id=%22g3%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23FFF8FC%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23F6C1D0%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22400%22 height=%22300%22 fill=%22url(%23g3)%22/%3E%3Ccircle cx=%22200%22 cy=%22130%22 r=%2255%22 fill=%22rgba(255,255,255,0.3)%22/%3E%3Ctext x=%22200%22 y=%22138%22 font-family=%22serif%22 font-size=%2248%22 fill=%22rgba(255,255,255,0.8)%22 text-anchor=%22middle%22%3E✾%3C/text%3E%3Ctext x=%22200%22 y=%22200%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22rgba(240,98,146,0.7)%22 text-anchor=%22middle%22%3EAdd your photo%3C/text%3E%3C/svg%3E'"
+            />
+          </div>
+          <div class="gallery-caption">
+            <p class="gallery-caption-text">Memory 3</p>
+            <span class="gallery-icon">✦</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="gallery-card reveal-up" data-index="3" tabindex="0" aria-label="Gallery photo 4">
+        <div class="gallery-card-inner">
+          <div class="gallery-img-wrap">
+            <img
+              src="assets/images/photo4.jpg"
+              data-src="assets/images/photo4.jpg"
+              alt="Memory 4"
+              class="gallery-img"
+              loading="lazy"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3CdefinitionsGradient%3E%3CdefinitionsLinearGradient id=%22g4%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23F8BBD9%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23E91E8C%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22400%22 height=%22300%22 fill=%22url(%23g4)%22/%3E%3Ccircle cx=%22200%22 cy=%22130%22 r=%2255%22 fill=%22rgba(255,255,255,0.3)%22/%3E%3Ctext x=%22200%22 y=%22138%22 font-family=%22serif%22 font-size=%2248%22 fill=%22rgba(255,255,255,0.8)%22 text-anchor=%22middle%22%3E✿%3C/text%3E%3Ctext x=%22200%22 y=%22200%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22rgba(255,255,255,0.7)%22 text-anchor=%22middle%22%3EAdd your photo%3C/text%3E%3C/svg%3E'"
+            />
+          </div>
+          <div class="gallery-caption">
+            <p class="gallery-caption-text">Memory 4</p>
+            <span class="gallery-icon">✦</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="gallery-card reveal-up" data-index="4" tabindex="0" aria-label="Gallery photo 5">
+        <div class="gallery-card-inner">
+          <div class="gallery-img-wrap">
+            <img
+              src="assets/images/photo5.jpg"
+              data-src="assets/images/photo5.jpg"
+              alt="Memory 5"
+              class="gallery-img"
+              loading="lazy"
+              onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3CdefinitionsGradient%3E%3CdefinitionsLinearGradient id=%22g5%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22%3E%3Cstop offset=%220%25%22 stop-color=%22%23FCE4EC%22/%3E%3Cstop offset=%22100%25%22 stop-color=%22%23F06292%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width=%22400%22 height=%22300%22 fill=%22url(%23g5)%22/%3E%3Ccircle cx=%22200%22 cy=%22130%22 r=%2255%22 fill=%22rgba(255,255,255,0.3)%22/%3E%3Ctext x=%22200%22 y=%22138%22 font-family=%22serif%22 font-size=%2248%22 fill=%22rgba(255,255,255,0.8)%22 text-anchor=%22middle%22%3E❀%3C/text%3E%3Ctext x=%22200%22 y=%22200%22 font-family=%22sans-serif%22 font-size=%2218%22 fill=%22rgba(255,255,255,0.7)%22 text-anchor=%22middle%22%3EAdd your photo%3C/text%3E%3C/svg%3E'"
+            />
+          </div>
+          <div class="gallery-caption">
+            <p class="gallery-caption-text">Memory 5</p>
+            <span class="gallery-icon">✦</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ========== QUOTE SECTION ========== -->
+  <section id="quotes" class="quotes-section" aria-label="Quotes">
+    <div class="quote-carousel" id="quote-carousel">
+      <div class="quote-track" id="quote-track">
+        <div class="quote-slide active">
+          <div class="quote-card glass-card">
+            <span class="quote-mark">"</span>
+            <p class="quote-text">Every flower blooms at its own pace, and so do you.</p>
+            <span class="quote-author">— Pink Lily Garden</span>
+          </div>
+        </div>
+        <div class="quote-slide">
+          <div class="quote-card glass-card">
+            <span class="quote-mark">"</span>
+            <p class="quote-text">In every smile, there is a universe of untold stories waiting to bloom.</p>
+            <span class="quote-author">— F-Azaa</span>
+          </div>
+        </div>
+        <div class="quote-slide">
+          <div class="quote-card glass-card">
+            <span class="quote-mark">"</span>
+            <p class="quote-text">Like a lily reaching for the sun, keep growing towards your light.</p>
+            <span class="quote-author">— Pink Lily Garden</span>
+          </div>
+        </div>
+        <div class="quote-slide">
+          <div class="quote-card glass-card">
+            <span class="quote-mark">"</span>
+            <p class="quote-text">Beauty isn't in the perfection — it's in the courage to bloom anyway.</p>
+            <span class="quote-author">— F-Azaa</span>
+          </div>
+        </div>
+        <div class="quote-slide">
+          <div class="quote-card glass-card">
+            <span class="quote-mark">"</span>
+            <p class="quote-text">You are someone's favorite thought, someone's reason to smile today.</p>
+            <span class="quote-author">— Pink Lily Garden</span>
+          </div>
+        </div>
+      </div>
+      <div class="quote-dots" id="quote-dots" aria-label="Quote navigation">
+        <button class="qdot active" data-i="0" aria-label="Quote 1"></button>
+        <button class="qdot" data-i="1" aria-label="Quote 2"></button>
+        <button class="qdot" data-i="2" aria-label="Quote 3"></button>
+        <button class="qdot" data-i="3" aria-label="Quote 4"></button>
+        <button class="qdot" data-i="4" aria-label="Quote 5"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MESSAGE SECTION ========== -->
+  <section id="message" class="message-section" aria-label="Message">
+    <div class="section-header reveal-up">
+      <span class="section-tag">✿ Message</span>
+      <h2 class="section-title">A Little Note For You</h2>
+    </div>
+    <div class="message-card glass-card reveal-up" id="message-card">
+      <div class="message-flower-deco" aria-hidden="true">
+        <img src="assets/svg/sakura.svg" alt="" loading="lazy" />
+      </div>
+      <p class="message-text" id="message-text" aria-live="polite"></p>
+      <div class="message-cursor" id="message-cursor" aria-hidden="true">|</div>
+      <button class="btn-replay" id="btn-replay" aria-label="Replay animation">
+        ↺ Replay
+      </button>
+      <div class="message-footer-deco" aria-hidden="true">
+        <img src="assets/svg/babys-breath.svg" alt="" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COUNTER SECTION ========== -->
+  <section id="counter" class="counter-section" aria-label="Statistics">
+    <div class="counter-grid">
+      <div class="counter-card glass-card reveal-up" tabindex="0">
+        <div class="counter-icon">📸</div>
+        <div class="counter-number" data-target="5" id="cnt-photos">0</div>
+        <div class="counter-label">Photos</div>
+      </div>
+      <div class="counter-card glass-card reveal-up" tabindex="0">
+        <div class="counter-icon">✨</div>
+        <div class="counter-number" id="cnt-visitors">0</div>
+        <div class="counter-label">Visitors</div>
+        <div class="counter-infinite">∞</div>
+      </div>
+      <div class="counter-card glass-card reveal-up" tabindex="0">
+        <div class="counter-icon">😊</div>
+        <div class="counter-number" data-target="100" id="cnt-smile">0</div>
+        <div class="counter-label">Smile</div>
+        <div class="counter-pct">%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MUSIC SECTION ========== -->
+  <section id="music" class="music-section" aria-label="Music Player">
+    <div class="section-header reveal-up">
+      <span class="section-tag">✿ Music</span>
+      <h2 class="section-title">Background Melody</h2>
+      <p class="section-sub">A song that carries the moment</p>
+    </div>
+
+    <div class="music-player glass-card reveal-up" id="music-player">
+      <!-- Vinyl Record -->
+      <div class="vinyl-wrap">
+        <div class="vinyl-record" id="vinyl-record">
+          <div class="vinyl-inner">
+            <div class="vinyl-label">
+              <span class="vinyl-logo">F</span>
+            </div>
+          </div>
+        </div>
+        <div class="vinyl-arm" id="vinyl-arm"></div>
+      </div>
+
+      <!-- Player Info & Controls -->
+      <div class="player-main">
+        <!-- Song info -->
+        <div class="player-info">
+          <p class="player-title">Masa Ini Masa Nanti Masa Indah Lainnya</p>
+          <p class="player-artist">Nuca</p>
+        </div>
+
+        <!-- Equalizer Animation -->
+        <div class="equalizer" id="equalizer" aria-hidden="true">
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+          <span class="eq-bar"></span>
+        </div>
+
+        <!-- Progress -->
+        <div class="player-progress-wrap">
+          <span class="player-time" id="current-time">0:00</span>
+          <div class="player-progress" id="player-progress" role="slider" aria-label="Song progress">
+            <div class="player-progress-fill" id="progress-fill"></div>
+            <div class="player-progress-thumb" id="progress-thumb"></div>
+          </div>
+          <span class="player-time" id="total-time">0:00</span>
+        </div>
+
+        <!-- Controls -->
+        <div class="player-controls">
+          <!-- Volume -->
+          <div class="volume-wrap">
+            <button class="vol-icon" id="vol-icon" aria-label="Toggle mute">🔊</button>
+            <input type="range" class="vol-slider" id="vol-slider" min="0" max="1" step="0.01" value="0.7" aria-label="Volume" />
+          </div>
+
+          <!-- Play/Pause -->
+          <button class="btn-play-pause" id="btn-play-pause" aria-label="Play">
+            <span id="play-icon">▶</span>
+          </button>
+
+          <!-- Placeholder for future controls -->
+          <div class="extra-ctrl">
+            <button class="ctrl-btn" id="btn-loop" aria-label="Loop" title="Loop">⟳</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden audio element -->
+    <audio id="audio-player" preload="metadata" aria-hidden="true">
+      <source src="assets/music/masa-ini.mp3" type="audio/mpeg" />
+    </audio>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer" class="site-footer" role="contentinfo">
+    <!-- Lily decorations -->
+    <div class="footer-lily footer-lily-left" aria-hidden="true">
+      <img src="assets/svg/pink-lily.svg" alt="" loading="lazy" />
+    </div>
+    <div class="footer-lily footer-lily-right" aria-hidden="true">
+      <img src="assets/svg/pink-lily.svg" alt="" loading="lazy" />
+    </div>
+
+    <div class="footer-content glass-card">
+      <div class="footer-logo" id="footer-logo">F-Azaa</div>
+      <p class="footer-tagline">Every Smile Has A Story.</p>
+      <div class="footer-divider"></div>
+      <p class="footer-made">
+        Made With <span class="footer-heart">♥</span> Love
+      </p>
+      <p class="footer-year">F-Azaa &copy; 2026</p>
+      <div class="footer-flowers" aria-hidden="true">
+        <img src="assets/svg/sakura.svg" alt="" loading="lazy" class="footer-deco-flower"/>
+        <img src="assets/svg/babys-breath.svg" alt="" loading="lazy" class="footer-deco-flower"/>
+        <img src="assets/svg/sakura.svg" alt="" loading="lazy" class="footer-deco-flower"/>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== FINAL EXPERIENCE ========== -->
+  <div class="final-experience" id="final-experience" aria-hidden="true">
+    <div class="final-petal-shower" id="final-petals"></div>
+    <div class="final-content" id="final-content">
+      <p class="final-quote">"Every flower blooms in its own time."</p>
+      <div class="final-logo">F-Azaa</div>
+    </div>
+  </div>
+
+  <!-- ========== EASTER EGG MODAL ========== -->
+  <div class="easter-modal" id="easter-modal" role="dialog" aria-modal="true" aria-label="Easter egg found" aria-hidden="true">
+    <div class="easter-modal-inner glass-card">
+      <button class="easter-close" id="easter-close" aria-label="Close">✕</button>
+      <div class="easter-icon">🌸</div>
+      <h3 class="easter-title">You found the hidden page.</h3>
+      <p class="easter-sub">wkwkwk selamatt kebuka hidden page inii aku cuma mauu bilangg, <br> makasihh yaa azaliaa fitrianii my tuan putri solo guaa <br> akuu ngerasaa seneng bangett kemarinn <br> <br> 02 - 07 - 2026 <br> <br> "dengan hadirmuu di hidupku <br> sudah ku merasa cukup" <br> ✨💐🤍✨🌸🩷</p>
+      <div class="easter-confetti" id="easter-confetti"></div>
+    </div>
+  </div>
+  <div class="easter-overlay" id="easter-overlay"></div>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <div class="lightbox-bg" id="lightbox-bg"></div>
+    <div class="lightbox-inner">
+      <button class="lb-btn lb-close" id="lb-close" aria-label="Close lightbox">✕</button>
+      <button class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">‹</button>
+      <div class="lb-img-wrap">
+        <img class="lb-img" id="lb-img" src="" alt="Full size photo" />
+      </div>
+      <button class="lb-btn lb-next" id="lb-next" aria-label="Next photo">›</button>
+      <div class="lb-caption" id="lb-caption"></div>
+    </div>
+  </div>
+
+  <!-- ========== FLOATING MINI PLAYER ========== -->
+  <div class="mini-player glass-card" id="mini-player" aria-label="Mini music player">
+    <div class="mini-vinyl" id="mini-vinyl">
+      <span>F</span>
+    </div>
+    <div class="mini-info">
+      <p class="mini-title">Masa Ini...</p>
+      <div class="mini-eq" id="mini-eq">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+    <button class="mini-play" id="mini-play" aria-label="Play/Pause">▶</button>
+  </div>
+
+  <!-- ========== CANVAS FOR CONFETTI ========== -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>

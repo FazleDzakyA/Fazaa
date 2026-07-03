@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 220" fill="none">
+  <!-- Single lily head, no stem — for corner/accent use -->
+  <defs>
+    <radialGradient id="lp5a" cx="38%" cy="72%" r="68%">
+      <stop offset="0%" stop-color="#FFD6E8"/>
+      <stop offset="100%" stop-color="#EC407A"/>
+    </radialGradient>
+    <radialGradient id="lp5b" cx="62%" cy="28%" r="62%">
+      <stop offset="0%" stop-color="#FFF8FC"/>
+      <stop offset="100%" stop-color="#F48FB1"/>
+    </radialGradient>
+    <radialGradient id="lc5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDE7"/>
+      <stop offset="100%" stop-color="#FFD54F"/>
+    </radialGradient>
+    <filter id="glow5">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glow5s">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Glow halo -->
+  <circle cx="90" cy="100" r="78" fill="rgba(255,183,213,0.2)" filter="url(#glow5)"/>
+
+  <!-- 6 petals arranged in lily pattern -->
+  <!-- Back 3 -->
+  <ellipse cx="90" cy="50"  rx="22" ry="55" fill="url(#lp5a)" opacity="0.6" transform="rotate(-35 90 100)"/>
+  <ellipse cx="90" cy="50"  rx="22" ry="55" fill="url(#lp5b)" opacity="0.6" transform="rotate(35 90 100)"/>
+  <ellipse cx="90" cy="152" rx="22" ry="55" fill="url(#lp5a)" opacity="0.6"/>
+  <!-- Front 3 -->
+  <ellipse cx="90" cy="52"  rx="20" ry="53" fill="url(#lp5a)" transform="rotate(-12 90 100)"/>
+  <ellipse cx="90" cy="52"  rx="20" ry="53" fill="url(#lp5b)" transform="rotate(12 90 100)"/>
+  <ellipse cx="90" cy="150" rx="20" ry="53" fill="url(#lp5b)" opacity="0.9" transform="rotate(183 90 100)"/>
+
+  <!-- Lily spots -->
+  <circle cx="78"  cy="92"  r="2.8" fill="#880E4F" opacity="0.5"/>
+  <circle cx="86"  cy="83"  r="2.2" fill="#880E4F" opacity="0.42"/>
+  <circle cx="102" cy="92"  r="2.8" fill="#880E4F" opacity="0.5"/>
+  <circle cx="94"  cy="83"  r="2.2" fill="#880E4F" opacity="0.42"/>
+  <circle cx="90"  cy="95"  r="2"   fill="#AD1457"  opacity="0.38"/>
+  <circle cx="78"  cy="108" r="2.2" fill="#880E4F" opacity="0.4"/>
+  <circle cx="102" cy="108" r="2.2" fill="#880E4F" opacity="0.4"/>
+
+  <!-- Veins -->
+  <path d="M90 140 Q76 114 70 65"  stroke="#E91E63" stroke-width="1" opacity="0.28" fill="none"/>
+  <path d="M90 140 Q104 114 110 65" stroke="#E91E63" stroke-width="1" opacity="0.28" fill="none"/>
+  <path d="M90 140 Q90 115 90 64"   stroke="#C2185B" stroke-width="0.8" opacity="0.2" fill="none"/>
+
+  <!-- Highlights -->
+  <ellipse cx="79" cy="80"  rx="6"  ry="20" fill="white" opacity="0.16" transform="rotate(-12 79 80)"/>
+  <ellipse cx="101" cy="80" rx="6"  ry="20" fill="white" opacity="0.16" transform="rotate(12 101 80)"/>
+
+  <!-- Center (larger, prominent) -->
+  <circle cx="90" cy="100" r="17" fill="url(#lc5)" filter="url(#glow5s)"/>
+  <circle cx="90" cy="100" r="8"  fill="#FFD700"/>
+
+  <!-- 6 stamens -->
+  <line x1="90" y1="100" x2="90"  y2="74"  stroke="#C8E6C9" stroke-width="1.8"/>
+  <circle cx="90"  cy="72"  r="4.5" fill="#FFEE58"/>
+  <line x1="90" y1="100" x2="111" y2="87"  stroke="#C8E6C9" stroke-width="1.8"/>
+  <circle cx="113" cy="85"  r="4.5" fill="#F9A825"/>
+  <line x1="90" y1="100" x2="112" y2="113" stroke="#C8E6C9" stroke-width="1.8"/>
+  <circle cx="114" cy="115" r="4.5" fill="#FFEE58"/>
+  <line x1="90" y1="100" x2="90"  y2="126" stroke="#C8E6C9" stroke-width="1.8"/>
+  <circle cx="90"  cy="128" r="4.5" fill="#F9A825"/>
+  <line x1="90" y1="100" x2="68"  y2="113" stroke="#C8E6C9" stroke-width="1.8"/>
+  <circle cx="66"  cy="115" r="4.5" fill="#FFEE58"/>
+  <line x1="90" y1="100" x2="68"  y2="87"  stroke="#C8E6C9" stroke-width="1.8"/>
+  <circle cx="66"  cy="85"  r="4.5" fill="#F9A825"/>
+
+  <!-- Small sparkle dots -->
+  <circle cx="30"  cy="30"  r="3" fill="#FFD6E8" opacity="0.6"/>
+  <circle cx="148" cy="24"  r="2" fill="#F8BBD9" opacity="0.5"/>
+  <circle cx="155" cy="168" r="3" fill="#FFD6E8" opacity="0.55"/>
+  <circle cx="22"  cy="158" r="2" fill="#F8BBD9" opacity="0.5"/>
+</svg>

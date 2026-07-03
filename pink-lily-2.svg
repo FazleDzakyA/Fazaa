@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 340" fill="none">
+  <defs>
+    <radialGradient id="lp1a" cx="40%" cy="75%" r="65%">
+      <stop offset="0%" stop-color="#FFD6E8"/>
+      <stop offset="100%" stop-color="#F48FB1"/>
+    </radialGradient>
+    <radialGradient id="lp1b" cx="60%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#FCE4EC"/>
+      <stop offset="100%" stop-color="#E91E8C"/>
+    </radialGradient>
+    <radialGradient id="lc1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDE7"/>
+      <stop offset="100%" stop-color="#FFD54F"/>
+    </radialGradient>
+    <filter id="glow1">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Stem with gentle curve -->
+  <path d="M110 328 Q107 275 108 230 Q109 190 110 160" stroke="#66BB6A" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Secondary stem branching right -->
+  <path d="M110 230 Q128 210 145 195" stroke="#81C784" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+
+  <!-- Leaves -->
+  <path d="M110 270 Q80 248 66 258 Q88 263 110 270Z" fill="#81C784"/>
+  <path d="M110 250 Q140 228 156 238 Q134 243 110 250Z" fill="#66BB6A"/>
+  <path d="M110 220 Q82 202 68 210 Q90 215 110 220Z" fill="#A5D6A7"/>
+  <path d="M110 200 Q136 182 150 190 Q128 195 110 200Z" fill="#81C784"/>
+
+  <!-- Blossom glow halo -->
+  <circle cx="110" cy="118" r="60" fill="rgba(255,183,213,0.18)"/>
+
+  <!-- Back petals (3) -->
+  <ellipse cx="110" cy="70"  rx="22" ry="52" fill="url(#lp1a)" opacity="0.65" transform="rotate(-38 110 118)"/>
+  <ellipse cx="110" cy="70"  rx="22" ry="52" fill="url(#lp1a)" opacity="0.65" transform="rotate(38 110 118)"/>
+  <ellipse cx="110" cy="172" rx="22" ry="52" fill="url(#lp1b)" opacity="0.65" transform="rotate(0 110 118)"/>
+
+  <!-- Front petals (3) -->
+  <ellipse cx="110" cy="72"  rx="20" ry="50" fill="url(#lp1a)" transform="rotate(-14 110 118)"/>
+  <ellipse cx="110" cy="72"  rx="20" ry="50" fill="url(#lp1a)" transform="rotate(14 110 118)"/>
+  <ellipse cx="110" cy="170" rx="20" ry="50" fill="url(#lp1b)" opacity="0.9" transform="rotate(185 110 118)"/>
+
+  <!-- Petal veins -->
+  <path d="M110 155 Q96 110 90 72"  stroke="#F06292" stroke-width="0.9" opacity="0.35" fill="none"/>
+  <path d="M110 155 Q124 110 130 72" stroke="#F06292" stroke-width="0.9" opacity="0.35" fill="none"/>
+  <path d="M110 155 Q110 128 110 82" stroke="#AD1457" stroke-width="0.7" opacity="0.25" fill="none"/>
+
+  <!-- Petal shine -->
+  <ellipse cx="100" cy="95" rx="6" ry="18" fill="white" opacity="0.18" transform="rotate(-14 100 95)"/>
+  <ellipse cx="120" cy="95" rx="6" ry="18" fill="white" opacity="0.18" transform="rotate(14 120 95)"/>
+
+  <!-- Center -->
+  <circle cx="110" cy="118" r="14" fill="url(#lc1)" filter="url(#glow1)"/>
+  <circle cx="110" cy="118" r="7"  fill="#FFCA28"/>
+
+  <!-- Stamens (6) -->
+  <line x1="110" y1="118" x2="110" y2="96"  stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="110" cy="94"  r="3.5" fill="#FFEE58"/>
+  <line x1="110" y1="118" x2="125" y2="106" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="127" cy="104" r="3.5" fill="#F9A825"/>
+  <line x1="110" y1="118" x2="126" y2="130" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="128" cy="132" r="3.5" fill="#FFEE58"/>
+  <line x1="110" y1="118" x2="110" y2="140" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="110" cy="142" r="3.5" fill="#F9A825"/>
+  <line x1="110" y1="118" x2="94"  y2="130" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="92"  cy="132" r="3.5" fill="#FFEE58"/>
+  <line x1="110" y1="118" x2="94"  y2="106" stroke="#A5D6A7" stroke-width="1.5"/>
+  <circle cx="92"  cy="104" r="3.5" fill="#F9A825"/>
+
+  <!-- Side bud on branch -->
+  <ellipse cx="148" cy="185" rx="10" ry="20" fill="#F8BBD9" transform="rotate(-10 148 185)"/>
+  <ellipse cx="148" cy="183" rx="7"  ry="16" fill="#FCE4EC" opacity="0.8" transform="rotate(-10 148 183)"/>
+  <path d="M148 200 Q152 185 160 178" stroke="#F06292" stroke-width="1" fill="none" opacity="0.5"/>
+</svg>
